@@ -8,7 +8,9 @@ Aquí encontrarás un índice con enlaces directos a las localizaciones de los t
     * [Discurso OAK](https://github.com/illustietor/pokered_SPANISH/wiki/Localizaci%C3%B3n-de-textos#discurso-oak)
     
 * Menús
+    * [Tabla de texto]
     * [START](https://github.com/illustietor/pokered_SPANISH/wiki/Localizaci%C3%B3n-de-textos#start)
+    * [Batalla]
     * [Otros menús](https://github.com/illustietor/pokered_SPANISH/wiki/Localizaci%C3%B3n-de-textos#otros-men%C3%BAs)
 
 * Pokémon
@@ -18,6 +20,9 @@ Aquí encontrarás un índice con enlaces directos a las localizaciones de los t
 
 * Entrenadores
     * [Nombres entrenadores](https://github.com/illustietor/pokered_SPANISH/wiki/Localizaci%C3%B3n-de-textos#nombres-entrenadores)
+
+* Otros
+    * [Caracteres de texto personalizados]
 
 ***
 # Inicio del juego
@@ -45,14 +50,42 @@ Aquí encontrarás un índice con enlaces directos a las localizaciones de los t
 
 ***
 # Menús
+### Tabla de texto
+* [Alfabetos](https://github.com/illustietor/pokered_SPANISH/blob/54004e38762fdc3243499a37e805ce0ae110a426/data/text/alphabets.asm)
+    > Especifica como se muestran los caracteres introducibles en la caja de introducción de texto.​
+
+* [Preguntas](https://github.com/illustietor/pokered_SPANISH/blob/54004e38762fdc3243499a37e805ce0ae110a426/engine/menus/naming_screen.asm#L484)
+    > Son las preguntas a la hora de introducir texto. Las tres principales son tu nombre, el nombre del rival y el apodo del pokemon.​ El "NameTextString" lo he dejado en blanco porque en la versión inglesa era un inicio de pregunta que se repite en la introducción de nombre del prota y el rival, pero que en español no tiene mucho sentido de usar.​
 
 ### START
 * [Menú START](https://github.com/illustietor/pokered_SPANISH/blob/54004e38762fdc3243499a37e805ce0ae110a426/engine/menus/draw_start_menu.asm#L62)
     > Menú que aparece al pulsar START durante el juego.
 
+### Batalla
+* [Menú batalla](https://github.com/illustietor/pokered_SPANISH/blob/54004e38762fdc3243499a37e805ce0ae110a426/data/text_boxes.asm#L68)
+    > El clásico menú de batalla: LUCHA / POkéMON / OBJ. / ESC
+
+* [Menú batalla zona safari](https://github.com/illustietor/pokered_SPANISH/blob/54004e38762fdc3243499a37e805ce0ae110a426/data/text_boxes.asm#L72)
+    > El menú de batalla en los encuentros de la zona safari: BALLx / CEBO / LANZA ROCA / CORRE
+
+* [Menú cambio de Pokémon en batalla](https://github.com/illustietor/pokered_SPANISH/blob/54004e38762fdc3243499a37e805ce0ae110a426/data/text_boxes.asm#L76)
+    > El minimenú que aparece al seleccionar un Pokémon en batalla para hacer un cambio o ver su estado: CAMBIO / ESTAD. / SALIR
+
 ### Otros menús
 * [CENT. CAMBIO / COLISEO / SALIR​](https://github.com/illustietor/pokered_SPANISH/blob/54004e38762fdc3243499a37e805ce0ae110a426/engine/menus/main_menu.asm#L341)
     > Menú que aparece al hablar con el NPC de los centros Pokémon que se encarga de las conexiones por cable link.
+
+* [COMPRAR / VENDER / ¡ADIÓS!](https://github.com/illustietor/pokered_SPANISH/blob/54004e38762fdc3243499a37e805ce0ae110a426/data/text_boxes.asm#L39)
+    > Primer menú de texto que aparece al hablar con un vendedor.
+
+* [USAR / TIRAR](https://github.com/illustietor/pokered_SPANISH/blob/54004e38762fdc3243499a37e805ce0ae110a426/data/text_boxes.asm#L46)
+    > Caja que aparece al interactuar con un objeto desde el menú de objetos.
+
+* [DIN.](https://github.com/illustietor/pokered_SPANISH/blob/54004e38762fdc3243499a37e805ce0ae110a426/data/text_boxes.asm#L59)
+    > Texto de "dinero" que (creo) es el que acompaña la cifra de tu dinero total cuando hablas con un vendedor.
+
+* [SÍ / NO](https://github.com/illustietor/pokered_SPANISH/blob/54004e38762fdc3243499a37e805ce0ae110a426/data/yes_no_menu_strings.asm#L20)
+    > Menús de "NO / SÍ", "Sí / NO", "TRATO / SALIR" y "CURAR / SALIR". Las de "NORTH-WEST", "SOUTH-EAST" y "NORTH-EAST" no las he traducido ya que en el binario de la ROM española tampoco lo están.​
 
 ***
 # Pokémon
@@ -67,6 +100,7 @@ Aquí encontrarás un índice con enlaces directos a las localizaciones de los t
 ### Movimientos Pokémon
 * (Falta información)
 
+***
 # Entrenadores
 
 ### Nombres entrenadores
@@ -74,3 +108,19 @@ Aquí encontrarás un índice con enlaces directos a las localizaciones de los t
     > Tipos de entrenadores Pokémon y nombres de entrenadores importantes (líderes de gimnasio, alto mando...).
 * [Punteros nombres entrenadores](https://github.com/illustietor/pokered_SPANISH/blob/54004e38762fdc3243499a37e805ce0ae110a426/data/trainers/names.asm)
     > Tipos de entrenadores (otra vez). Ni idea para que sirve esta lista otra vez, pero yo la traduzco tambien por si acaso.
+
+***
+# Otros
+
+### Caracteres de texto personalizados
+* [Mapa de caracteres](https://github.com/illustietor/pokered_SPANISH/blob/54004e38762fdc3243499a37e805ce0ae110a426/charmap.asm)
+    > Es la lista que determina las equivalencias entre el texto escrito en ASM y el código hexadecimal que al compilar se graba en la ROM. El caracter representado en el juego dependerá del gráfico guardado en la dirección hexadecimal al que apunte.
+
+* [Fuente de texto principal](https://github.com/illustietor/pokered_SPANISH/blob/54004e38762fdc3243499a37e805ce0ae110a426/gfx/font/font.png)
+    > Se trata de un archivo .png donde están representados gráficamente los caracteres de texto principales que apareceran en el juego. Tiene un tamaño de 8 tiles de alto por 16 tiles de ancho (cada tile mide 8x8px de tamaño). Cada tile está representado por dos nibbles: el primer nibble indica la fila y el segundo nibble la columna. La primera posición de la tabla (esquina superior izquierda) es $80, y la última (esquina inferior derecha) $FF.
+
+* [Fuente de texto extra](https://github.com/illustietor/pokered_SPANISH/blob/54004e38762fdc3243499a37e805ce0ae110a426/gfx/font/font_extra.png)
+    > ?
+
+* [Fuente de texto batalla extra](https://github.com/illustietor/pokered_SPANISH/blob/54004e38762fdc3243499a37e805ce0ae110a426gfx/font/font_battle_extra.png)
+    > ?
