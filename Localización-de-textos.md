@@ -8,9 +8,9 @@ Aquí encontrarás un índice con enlaces directos a las localizaciones de los t
     * [Discurso OAK](https://github.com/illustietor/pokered_SPANISH/wiki/Localizaci%C3%B3n-de-textos#discurso-oak)
     
 * Menús
-    * [Tabla de texto]
+    * [Tabla de texto](https://github.com/illustietor/pokered_SPANISH/wiki/Localizaci%C3%B3n-de-textos#tabla-de-texto)
     * [START](https://github.com/illustietor/pokered_SPANISH/wiki/Localizaci%C3%B3n-de-textos#start)
-    * [Batalla]
+    * [Batalla](https://github.com/illustietor/pokered_SPANISH/wiki/Localizaci%C3%B3n-de-textos#batalla)
     * [Otros menús](https://github.com/illustietor/pokered_SPANISH/wiki/Localizaci%C3%B3n-de-textos#otros-men%C3%BAs)
 
 * Pokémon
@@ -22,7 +22,7 @@ Aquí encontrarás un índice con enlaces directos a las localizaciones de los t
     * [Nombres entrenadores](https://github.com/illustietor/pokered_SPANISH/wiki/Localizaci%C3%B3n-de-textos#nombres-entrenadores)
 
 * Otros
-    * [Caracteres de texto personalizados]
+    * [Caracteres de texto personalizados](https://github.com/illustietor/pokered_SPANISH/wiki/Localizaci%C3%B3n-de-textos#caracteres-de-texto-personalizados)
 
 ***
 # Inicio del juego
