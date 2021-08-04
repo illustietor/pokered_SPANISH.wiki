@@ -16,6 +16,9 @@ Aquí encontrarás un índice con enlaces directos a las localizaciones de los t
     * [Tipos Pokémon](https://github.com/illustietor/pokered_SPANISH/wiki/Localizaci%C3%B3n-de-textos#tipos-pok%C3%A9mon)
     * [Movimientos Pokémon](https://github.com/illustietor/pokered_SPANISH/wiki/Localizaci%C3%B3n-de-textos#movimientos-pok%C3%A9mon)
 
+* Entrenadores
+    * [Nombres entrenadores]()
+
 ***
 # Inicio del juego
 
@@ -63,3 +66,11 @@ Aquí encontrarás un índice con enlaces directos a las localizaciones de los t
 
 ### Movimientos Pokémon
 * (Falta información)
+
+# Entrenadores
+
+### Nombres entrenadores
+* [Nombres entrenadores](https://github.com/illustietor/pokered_SPANISH/blob/54004e38762fdc3243499a37e805ce0ae110a426/data/trainers/name_pointers.asm#L51)
+    > Tipos de entrenadores Pokémon y nombres de entrenadores importantes (líderes de gimnasio, alto mando...).
+* [Punteros nombres entrenadores](https://github.com/illustietor/pokered_SPANISH/blob/54004e38762fdc3243499a37e805ce0ae110a426/data/trainers/names.asm)
+    > Tipos de entrenadores (otra vez). Ni idea para que sirve esta lista otra vez, pero yo la traduzco tambien por si acaso.
