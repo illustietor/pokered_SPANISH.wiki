@@ -3,7 +3,7 @@ Aquí encontrarás un índice documentado con notas sobre todos los archivos del
 ## Índice
 * Inicio del juego
     * Pantalla de inicio
-    * [Menú de iniciar juego](https://github.com/illustietor/pokered_SPANISH/blob/54004e38762fdc3243499a37e805ce0ae110a426/engine/menus/main_menu.asm#L332)
+    * [Menú de iniciar juego](https://github.com/illustietor/pokered_SPANISH/wiki/Textos-traducidos/_edit#men%C3%BA-de-iniciar-juego)
         * Opciones
         * Caja de partida guardada
 
