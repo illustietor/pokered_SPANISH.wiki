@@ -3,5 +3,5 @@ Esta es la wiki del proyecto de traducción al español de [Pokered](https://git
 
 ## Índice
 * Textos traducidos
-* Tutoriales
+* [Tutoriales](https://github.com/illustietor/pokered_SPANISH/wiki/Tutoriales)
 * Trivia
