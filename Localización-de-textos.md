@@ -5,11 +5,16 @@ Aquí encontrarás un índice con enlaces directos a las localizaciones de los t
 * Inicio del juego
     * [Pantalla de inicio](https://github.com/illustietor/pokered_SPANISH/wiki/Localizaci%C3%B3n-de-textos#pantalla-de-inicio)
     * [Menú de iniciar juego](https://github.com/illustietor/pokered_SPANISH/wiki/Localizaci%C3%B3n-de-textos#men%C3%BA-de-iniciar-juego)
-    * [Discurso OAK]
+    * [Discurso OAK](https://github.com/illustietor/pokered_SPANISH/wiki/Localizaci%C3%B3n-de-textos#discurso-oak)
     
 * Menús
+    * [START]
     * [Otros menús](https://github.com/illustietor/pokered_SPANISH/wiki/Localizaci%C3%B3n-de-textos#otros-men%C3%BAs)
 
+* Pokémon
+    * [Nombres Pokémon]
+    * [Tipos Pokémon]
+    * [Movimientos Pokémon]
 
 ***
 # Inicio del juego
@@ -19,8 +24,11 @@ Aquí encontrarás un índice con enlaces directos a las localizaciones de los t
 
 ### Menú de iniciar juego
 * [CONTINUAR / NUEVO JUEGO / OPCIONES](https://github.com/illustietor/pokered_SPANISH/blob/54004e38762fdc3243499a37e805ce0ae110a426/engine/menus/main_menu.asm#L332)
+    > Menú que aparece después de la pantalla de título, el que sirve para cargar partida o acceder a las opciones.
 * [Caja de partida guardada](https://github.com/illustietor/pokered_SPANISH/blob/54004e38762fdc3243499a37e805ce0ae110a426/engine/menus/main_menu.asm#L426)
+    > La caja de datos que aparece tras pulsar "CONTINUAR" que nos informa del nombre, las medallas, el número de pokémon atrapados y el tiempo de juego.
 * [Opciones](https://github.com/illustietor/pokered_SPANISH/blob/54004e38762fdc3243499a37e805ce0ae110a426/engine/menus/main_menu.asm#L584)
+    > El menú de opciones dónde podemos seleccionar la velocidad del texto, si queremos activar las animaciones y el estilo de batalla.
 
 ### Discurso OAK
 * [Texto discurso OAK](https://github.com/illustietor/pokered_SPANISH/blob/54004e38762fdc3243499a37e805ce0ae110a426/data/text/text_2.asm#L1725)
@@ -35,7 +43,23 @@ Aquí encontrarás un índice con enlaces directos a las localizaciones de los t
 ***
 # Menús
 
+### START
+* [Menú START](https://github.com/illustietor/pokered_SPANISH/blob/54004e38762fdc3243499a37e805ce0ae110a426/engine/menus/draw_start_menu.asm#L62)
+    > Menú que aparece al pulsar START durante el juego.
+
 ### Otros menús
 * [CENT. CAMBIO / COLISEO / SALIR​](https://github.com/illustietor/pokered_SPANISH/blob/54004e38762fdc3243499a37e805ce0ae110a426/engine/menus/main_menu.asm#L341)
+    > Menú que aparece al hablar con el NPC de los centros Pokémon que se encarga de las conexiones por cable link.
 
 ***
+# Pokémon
+
+### Nombres Pokémon
+* (Falta información)
+
+### Tipos Pokémon
+* [Tipos Pokémon](https://github.com/illustietor/pokered_SPANISH/blob/54004e38762fdc3243499a37e805ce0ae110a426/data/types/names.asm#L28)
+    > Tipos de los Pokémon: Normal, Lucha, Volador, Veneno, Fuego, Agua, Planta, Eléctrico, Psíquico, Hielo, Tierra, Roca, Pájaro, Bicho, Fantasma y Dragón.
+
+### Movimientos Pokémon
+* (Falta información)
