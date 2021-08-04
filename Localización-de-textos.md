@@ -17,7 +17,7 @@ Aquí encontrarás un índice con enlaces directos a las localizaciones de los t
     * [Movimientos Pokémon](https://github.com/illustietor/pokered_SPANISH/wiki/Localizaci%C3%B3n-de-textos#movimientos-pok%C3%A9mon)
 
 * Entrenadores
-    * [Nombres entrenadores]()
+    * [Nombres entrenadores](https://github.com/illustietor/pokered_SPANISH/wiki/Localizaci%C3%B3n-de-textos#nombres-entrenadores)
 
 ***
 # Inicio del juego
