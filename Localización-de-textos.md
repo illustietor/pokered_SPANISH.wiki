@@ -8,13 +8,13 @@ Aquí encontrarás un índice con enlaces directos a las localizaciones de los t
     * [Discurso OAK](https://github.com/illustietor/pokered_SPANISH/wiki/Localizaci%C3%B3n-de-textos#discurso-oak)
     
 * Menús
-    * [START]
+    * [START](https://github.com/illustietor/pokered_SPANISH/wiki/Localizaci%C3%B3n-de-textos#start)
     * [Otros menús](https://github.com/illustietor/pokered_SPANISH/wiki/Localizaci%C3%B3n-de-textos#otros-men%C3%BAs)
 
 * Pokémon
-    * [Nombres Pokémon]
-    * [Tipos Pokémon]
-    * [Movimientos Pokémon]
+    * [Nombres Pokémon](https://github.com/illustietor/pokered_SPANISH/wiki/Localizaci%C3%B3n-de-textos#nombres-pok%C3%A9mon)
+    * [Tipos Pokémon](https://github.com/illustietor/pokered_SPANISH/wiki/Localizaci%C3%B3n-de-textos#tipos-pok%C3%A9mon)
+    * [Movimientos Pokémon](https://github.com/illustietor/pokered_SPANISH/wiki/Localizaci%C3%B3n-de-textos#movimientos-pok%C3%A9mon)
 
 ***
 # Inicio del juego
