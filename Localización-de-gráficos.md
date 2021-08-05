@@ -12,7 +12,7 @@ Aquí encontrarás un índice con enlaces directos a las localizaciones de gráf
 ### Logos y copyright
 * [Copyright](https://github.com/illustietor/pokered_SPANISH/blob/master/gfx/splash/copyright.png)
     > ![Copyright](https://github.com/illustietor/pokered_SPANISH/blob/master/gfx/splash/copyright.png)
-    >   > ?
+    >   > Texto que se usa en la pantalla inicial de copyright. El gráfico de la fecha (1995-9) también se utiliza en la pantalla de título.
 
 * [Gamefreak INC](https://github.com/illustietor/pokered_SPANISH/blob/master/gfx/title/gamefreak_inc.png)
     > ![Gamefreak INC](https://github.com/illustietor/pokered_SPANISH/blob/master/gfx/title/gamefreak_inc.png)
