@@ -3,6 +3,6 @@ Esta es la wiki del proyecto de traducción al español de [Pokered](https://git
 
 ## Índice
 * [Localización de textos](https://github.com/illustietor/pokered_SPANISH/wiki/Localizaci%C3%B3n-de-textos)
-* [Localización de gráficos]
+* [Localización de gráficos](https://github.com/illustietor/pokered_SPANISH/wiki/Localizaci%C3%B3n-de-gr%C3%A1ficos)
 * [Tutoriales](https://github.com/illustietor/pokered_SPANISH/wiki/Tutoriales)
 * Trivia
