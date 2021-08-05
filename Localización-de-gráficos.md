@@ -22,6 +22,10 @@ Aquí encontrarás un índice con enlaces directos a las localizaciones de gráf
     > ![Logo Gamefreak](https://github.com/illustietor/pokered_SPANISH/blob/master/gfx/splash/gamefreak_logo.png)
     >    > El logo de Gamefreak del inicio.
 
+* [Estrellas fugaces](https://github.com/illustietor/pokered_SPANISH/blob/master/gfx/splash/falling_star.png)
+    > ![Estrellas fugaces](https://github.com/illustietor/pokered_SPANISH/blob/master/gfx/splash/falling_star.png)
+    >    > Las estrellas que caen desde el logo de Gamefreak hacia abajo.
+
 * [Gamefreak presenta](https://github.com/illustietor/pokered_SPANISH/blob/master/gfx/splash/gamefreak_presents.png)
     > ![Gamefreak presenta](https://github.com/illustietor/pokered_SPANISH/blob/master/gfx/splash/gamefreak_presents.png)
     >    > El "presenta" no se dónde lo utilizan, en la pantalla de título creo que no sale.
