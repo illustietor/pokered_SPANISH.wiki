@@ -117,7 +117,8 @@ Aquí encontrarás un índice con enlaces directos a las localizaciones de los t
     > Es la lista que determina las equivalencias entre el texto escrito en ASM y el código hexadecimal que al compilar se graba en la ROM. El caracter representado en el juego dependerá del gráfico guardado en la dirección hexadecimal al que apunte.
 
 * [Fuente de texto principal](https://github.com/illustietor/pokered_SPANISH/blob/54004e38762fdc3243499a37e805ce0ae110a426/gfx/font/font.png)
-    > Se trata de un archivo .png donde están representados gráficamente los caracteres de texto principales que apareceran en el juego. Tiene un tamaño de 8 tiles de alto por 16 tiles de ancho (cada tile mide 8x8px de tamaño). Cada tile está representado por dos nibbles: el primer nibble indica la fila y el segundo nibble la columna. La primera posición de la tabla (esquina superior izquierda) es $80, y la última (esquina inferior derecha) $FF.
+    > ![Fuente de texto principal](https://github.com/illustietor/pokered_SPANISH/blob/54004e38762fdc3243499a37e805ce0ae110a426/gfx/font/font.png)
+    >    > Se trata de un archivo .png donde están representados gráficamente los caracteres de texto principales que apareceran en el juego. Tiene un tamaño de 8 tiles de alto por 16 tiles de ancho (cada tile mide 8x8px de tamaño). Cada tile está representado por dos nibbles: el primer nibble indica la fila y el segundo nibble la columna. La primera posición de la tabla (esquina superior izquierda) es $80, y la última (esquina inferior derecha) $FF.
 
 * [Fuente de texto extra](https://github.com/illustietor/pokered_SPANISH/blob/54004e38762fdc3243499a37e805ce0ae110a426/gfx/font/font_extra.png)
     > ?
