@@ -3,7 +3,7 @@ Aquí encontrarás un índice con enlaces directos a las localizaciones de gráf
 # Índice gráficos
 
 * Inicio del juego
-    * [Logos y copyright]
+    * [Logos y copyright](https://github.com/illustietor/pokered_SPANISH/wiki/Localizaci%C3%B3n-de-gr%C3%A1ficos#logos-y-copyright)
     * [Pantalla de título](https://github.com/illustietor/pokered_SPANISH/wiki/Localizaci%C3%B3n-de-gr%C3%A1ficos#pantalla-de-t%C3%ADtulo)
 
 
