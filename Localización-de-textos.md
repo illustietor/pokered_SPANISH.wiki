@@ -11,7 +11,7 @@ Aquí encontrarás un índice con enlaces directos a las localizaciones de los t
     * [Tabla de texto](https://github.com/illustietor/pokered_SPANISH/wiki/Localizaci%C3%B3n-de-textos#tabla-de-texto)
     * [START](https://github.com/illustietor/pokered_SPANISH/wiki/Localizaci%C3%B3n-de-textos#start)
     * [Batalla](https://github.com/illustietor/pokered_SPANISH/wiki/Localizaci%C3%B3n-de-textos#batalla)
-    * [PC]
+    * [PC](https://github.com/illustietor/pokered_SPANISH/wiki/Localizaci%C3%B3n-de-textos#pc)
     * [Otros menús](https://github.com/illustietor/pokered_SPANISH/wiki/Localizaci%C3%B3n-de-textos#otros-men%C3%BAs)
 
 * Pokémon
