@@ -133,4 +133,4 @@ Aquí encontrarás un índice con enlaces directos a las localizaciones de los t
 
 ### Lista de objetos
 * [Lista de objetos](https://github.com/illustietor/pokered_SPANISH/blob/e034fdf3047ca0fd3de0443544afffc215ff002b/data/items/names.asm)
-    > Lista con los nombres de todos los objetos del juego.
+    > Lista con los nombres de todos los objetos del juego (algunos incluso que no llegan a usarse). También incluye el nombre de los pisos (sótano, planta baja...) del menú del ascensor.
