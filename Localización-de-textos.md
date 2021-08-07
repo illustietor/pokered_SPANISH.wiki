@@ -11,6 +11,7 @@ Aquí encontrarás un índice con enlaces directos a las localizaciones de los t
     * [Tabla de texto](https://github.com/illustietor/pokered_SPANISH/wiki/Localizaci%C3%B3n-de-textos#tabla-de-texto)
     * [START](https://github.com/illustietor/pokered_SPANISH/wiki/Localizaci%C3%B3n-de-textos#start)
     * [Batalla](https://github.com/illustietor/pokered_SPANISH/wiki/Localizaci%C3%B3n-de-textos#batalla)
+    * [PC]
     * [Otros menús](https://github.com/illustietor/pokered_SPANISH/wiki/Localizaci%C3%B3n-de-textos#otros-men%C3%BAs)
 
 * Pokémon
@@ -71,6 +72,22 @@ Aquí encontrarás un índice con enlaces directos a las localizaciones de los t
 
 * [Menú cambio de Pokémon en batalla](https://github.com/illustietor/pokered_SPANISH/blob/54004e38762fdc3243499a37e805ce0ae110a426/data/text_boxes.asm#L76)
     > El minimenú que aparece al seleccionar un Pokémon en batalla para hacer un cambio o ver su estado: CAMBIO / ESTAD. / SALIR
+
+### PC
+* [Menús PC](https://github.com/illustietor/pokered_SPANISH/blob/e034fdf3047ca0fd3de0443544afffc215ff002b/engine/pokemon/bills_pc.asm)
+    * [Menú PC Principal](https://github.com/illustietor/pokered_SPANISH/blob/e034fdf3047ca0fd3de0443544afffc215ff002b/engine/pokemon/bills_pc.asm#L88)
+        > El primer menú que se abre al interactuar con el PC. Dependiendo del progreso de juego mostrará unas u otras opciones.
+    * [PC DE BILL](https://github.com/illustietor/pokered_SPANISH/blob/e034fdf3047ca0fd3de0443544afffc215ff002b/engine/pokemon/bills_pc.asm#L341)
+        > Menú para seleccionar qué acción quieres realizar en el PC de Bill.
+        * [ACCIÓN PC BILL](https://github.com/illustietor/pokered_SPANISH/blob/e034fdf3047ca0fd3de0443544afffc215ff002b/engine/pokemon/bills_pc.asm#L449)
+            > Opciones al interactuar con un Pokémon desde el PC de Bill.
+    * [PC DE JUGADOR](https://github.com/illustietor/pokered_SPANISH/blob/e034fdf3047ca0fd3de0443544afffc215ff002b/engine/menus/players_pc.asm#L243)
+        > Menú para seleccionar qué acción quieres realizar en el PC del JUGADOR.
+    * [PC DE OAK]
+        > ?
+
+* [HALL DE FAMA N.](https://github.com/illustietor/pokered_SPANISH/blob/e034fdf3047ca0fd3de0443544afffc215ff002b/engine/menus/league_pc.asm#L116)
+    > Creo que es el texto que acompaña al número del hall de la fama en el menú del PC.
 
 ### Otros menús
 * [CENT. CAMBIO / COLISEO / SALIR​](https://github.com/illustietor/pokered_SPANISH/blob/54004e38762fdc3243499a37e805ce0ae110a426/engine/menus/main_menu.asm#L341)
