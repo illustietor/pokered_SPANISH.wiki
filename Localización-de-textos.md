@@ -98,7 +98,11 @@ Aquí encontrarás un índice con enlaces directos a las localizaciones de los t
     > Tipos de los Pokémon: Normal, Lucha, Volador, Veneno, Fuego, Agua, Planta, Eléctrico, Psíquico, Hielo, Tierra, Roca, Pájaro, Bicho, Fantasma y Dragón.
 
 ### Movimientos Pokémon
-* (Falta información)
+* [Lista movimientos Pokémon](https://github.com/illustietor/pokered_SPANISH/blob/e034fdf3047ca0fd3de0443544afffc215ff002b/data/moves/names.asm)
+    > Lista de los nombres de todos los movimientos Pokémon del juego que se usan en los combates.
+
+* [Movimientos fuera de combate](https://github.com/illustietor/pokered_SPANISH/blob/e034fdf3047ca0fd3de0443544afffc215ff002b/data/moves/field_move_names.asm)
+    > Nombre de los movimientos que pueden usarse fuera de combate en el menú del equipo Pokémon.
 
 ***
 # Entrenadores
