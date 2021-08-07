@@ -23,6 +23,7 @@ Aquí encontrarás un índice con enlaces directos a las localizaciones de los t
 
 * Otros
     * [Caracteres de texto personalizados](https://github.com/illustietor/pokered_SPANISH/wiki/Localizaci%C3%B3n-de-textos#caracteres-de-texto-personalizados)
+    * [Lista de objetos]()
 
 ***
 # Inicio del juego
@@ -129,3 +130,7 @@ Aquí encontrarás un índice con enlaces directos a las localizaciones de los t
 
 * [Fuente de texto batalla extra](https://github.com/illustietor/pokered_SPANISH/blob/54004e38762fdc3243499a37e805ce0ae110a426gfx/font/font_battle_extra.png)
     > ?
+
+### Lista de objetos
+* [Lista de objetos](https://github.com/illustietor/pokered_SPANISH/blob/e034fdf3047ca0fd3de0443544afffc215ff002b/data/items/names.asm)
+    > Lista con los nombres de todos los objetos del juego.
