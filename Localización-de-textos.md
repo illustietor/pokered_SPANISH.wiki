@@ -8,13 +8,13 @@ Aquí encontrarás un índice con enlaces directos a las localizaciones de los t
     * [Discurso OAK](https://github.com/illustietor/pokered_SPANISH/wiki/Localizaci%C3%B3n-de-textos#discurso-oak)
     
 * Textos del juego
-    * [Textos 1]()
-    * [Textos 2]()
-    * [Textos 3]()
-    * [Textos 4]()
-    * [Textos 5]()
-    * [Textos 6]()
-    * [Textos 7]()
+    * [Textos 1](https://github.com/illustietor/pokered_SPANISH/wiki/Localizaci%C3%B3n-de-textos#textos-1)
+    * [Textos 2](https://github.com/illustietor/pokered_SPANISH/wiki/Localizaci%C3%B3n-de-textos#textos-2)
+    * [Textos 3](https://github.com/illustietor/pokered_SPANISH/wiki/Localizaci%C3%B3n-de-textos#textos-3)
+    * [Textos 4](https://github.com/illustietor/pokered_SPANISH/wiki/Localizaci%C3%B3n-de-textos#textos-4)
+    * [Textos 5](https://github.com/illustietor/pokered_SPANISH/wiki/Localizaci%C3%B3n-de-textos#textos-5)
+    * [Textos 6](https://github.com/illustietor/pokered_SPANISH/wiki/Localizaci%C3%B3n-de-textos#textos-6)
+    * [Textos 7](https://github.com/illustietor/pokered_SPANISH/wiki/Localizaci%C3%B3n-de-textos#textos-7)
 
 * Menús
     * [Tabla de texto](https://github.com/illustietor/pokered_SPANISH/wiki/Localizaci%C3%B3n-de-textos#tabla-de-texto)
@@ -142,73 +142,58 @@ Aquí encontrarás un índice con enlaces directos a las localizaciones de los t
 * [Pizarra Escuela](#689)
     > Textos que aparecen al interactuar con la pizarra de la escuela de Ciudad Verde que informan principalmente sobre los estados Pokémon (dormido, paralizado, envenenado...) y sus efectos.
 
+* [Papeleras Gimnasio Lt. Surge](#773)
+    > Textos que aparecen al interactuar con las papeleras del gimnasio de Lt. Surge.
+
+* [Objetos y fichas ocultas](#811)
+    > Textos que aparecen al encontrar objetos o fichas ocultas en el suelo.
+
+* [Estatuas Meseta Añil](#847)
+    > Textos que pueden leerse en las estatuas de la Meseta Añil.
+
+* [Más carteles varios](#865)
+    > ?
+
+* [Safari Balls agotadas](#891)
+    > Aviso del safari al agotarse las safari balls.
+
+* [Textos en batalla](#898)
+    > Textos informativos que aparecen en las batallas.
+
+* [Texto diálogos de menú](#1439)
+    > Las preguntas y textos que acompañan los menús emergentes de selección de opciones.
+
+* [Utiizando objetos de recuperación](#1473)
+    > Textos que aparecen al usar objetos que recuperan PS o el estado de los Pokémon.
+
+* [Diálogos PC](#1536)
+    > Textos que aparecen al interactual con los menús del PC.
+
+* [Diálogos cambio de fichas](#1732)
+    > Diálogos en la ventanilla de canjear fichas del casino por premios.
+
+* [PC OAK](#1773)
+    > Analisis de la PokéDex por Oak a través del PC.
+
 ### Textos 3
-* [a]()
-    > a
-
-* [a]()
-    > a
-
-* [a]()
-    > a
-
-* [a]()
-    > a
+* [?]()
+    > ?
 
 ### Textos 4
-* [a]()
-    > a
-
-* [a]()
-    > a
-
-* [a]()
-    > a
-
-* [a]()
-    > a
+* [?]()
+    > ?
 
 ### Textos 5
-* [a]()
-    > a
-
-* [a]()
-    > a
-
-* [a]()
-    > a
-
-* [a]()
-    > a
+* [?]()
+    > ?
 
 ### Textos 6
-* [a]()
-    > a
-
-* [a]()
-    > a
-
-* [a]()
-    > a
-
-* [a]()
-    > a
+* [?]()
+    > ?
 
 ### Textos 7
-* [a]()
-    > a
-
-* [a]()
-    > a
-
-* [a]()
-    > a
-
-* [a]()
-    > a
-
-
-
+* [?]()
+    > ?
 
 ***
 # Menús
