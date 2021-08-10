@@ -62,19 +62,139 @@ Aquí encontrarás un índice con enlaces directos a las localizaciones de los t
 ***
 # Textos del juego
 
-###Textos 1
-* [Llave magnética](https://github.com/illustietor/pokered_SPANISH/blob/34f65090ba6545a825bfcf8cdf4cfe6989b5be47/data/text/text_1.asm#L1)
+### Textos 1
+* [Llave magnética](https://github.com/illustietor/pokered_SPANISH/blob/f80f28155cddd385a7f8db68f800f23fb4d9400f/data/text/text_1.asm#L1)
     > Textos relacionados con el uso e interacción de la llave y puertas magnéticas en Sliph S.A.
 
-* [Caña de pescar](https://github.com/illustietor/pokered_SPANISH/blob/34f65090ba6545a825bfcf8cdf4cfe6989b5be47/data/text/text_1.asm#L25)
+* [Caña de pescar](https://github.com/illustietor/pokered_SPANISH/blob/f80f28155cddd385a7f8db68f800f23fb4d9400f/data/text/text_1.asm#L23)
     > Textos relacionados con el uso de las cañas de pescar.
 
-* [Se requiere FUERZA](https://github.com/illustietor/pokered_SPANISH/blob/34f65090ba6545a825bfcf8cdf4cfe6989b5be47/data/text/text_1.asm#L50)
+* [Se requiere FUERZA](https://github.com/illustietor/pokered_SPANISH/blob/f80f28155cddd385a7f8db68f800f23fb4d9400f/data/text/text_1.asm#L46)
     > Mensaje que aparece al interaccionar con un objeto (roca) que se puede mover usando FUERZA.
+
+* [Cartel Tienda Pokémon](https://github.com/illustietor/pokered_SPANISH/blob/f80f28155cddd385a7f8db68f800f23fb4d9400f/data/text/text_1.asm#L52)
+    > Texto que aparece al leer el cartel exterior de las tiendas pokémon (SHOP).
+
+* [Cartel Centro Pokémon](https://github.com/illustietor/pokered_SPANISH/blob/f80f28155cddd385a7f8db68f800f23fb4d9400f/data/text/text_1.asm#L58)
+    > Texto que aparece al leer el cartel exterior de los centros pokémon (POKé).
+
+* [Encontrando objetos](https://github.com/illustietor/pokered_SPANISH/blob/f80f28155cddd385a7f8db68f800f23fb4d9400f/data/text/text_1.asm#L64)
+    > Texto que aparecen al encontrar un objeto y el aviso correspondiente en caso de tener el inventario lleno.
+
+* [Ayudante Prof. Oak](https://github.com/illustietor/pokered_SPANISH/blob/f80f28155cddd385a7f8db68f800f23fb4d9400f/data/text/text_1.asm#L77)
+    > Textos de los ayudantes del Prof. Oak que revisan la Pokédex y te dan un premio si cumples con los requisitos.
+
+### Textos 2
+* [Acciones contrincante en combate](#L01)
+    > Textos en combate que informan de que el contrincante recoge su Pokémon o usa un objeto.
+
+* [Intercambio Pokémon](#L21))
+    > Textos que aparecen durante el intercambio Pokémon.
+
+* [Máquinas del casino](#L78)
+    > Textos que aparecen al interactuar y jugar con las máquinas tragaperras del casino.
+
+* [Estatua Gimnasios Pokémon](#135)
+    > Texto que aparece al interactuar con las estatuas informativas que hay en los gimnasios Pokémon.
+
+* [NPCs Centros Pokémon](#163)
+    > Diálogos con personajes que se encuentran dentro de los Centros Pokémon que hay repartidos por la región.
+
+* [Carteles varios](#302)
+    > Textos al interactuar con ciertos carteles libros/estanterías que dan pistas sobre el juego.
+
+* [Avisos Zona Safari](#331)
+    > Avisos que aparecen una vez se termina el tiempo en la Zona Safari.
+
+* [Acertijos Blaine](#345)
+    > Acertijos del Gimnasio Pokémon de Blaine en Isla Canela.
+
+* [Ordenador Bill](#427)
+    > Textos que aparecen al interactuar con el ordenador que hay en la casa de Bill.
+
+* [Ordenador Oak](#451)
+    > Textos que aparecen al interactuar con el ordenador en el laboratorio del Prof. Oak.
+
+* [Monedero y casino](#484)
+    > Textos relacionados con las fichas de juego del casino y otras cosas del casino.
+
+* [Cuadernos](#513)
+    > Textos que aparecen al leer diversos cuadernos de papel en el juego.
+
+* [Cartel Dojo](#615)
+    > Cartel Dojo.
+
+* [Cartel Meseta Añil](#619)
+    > Cartel Meseta Añil.
+
+* [Super Nintendo](#625)
+    > Texto que aparece al interactuar con una SNES.
+
+* [Prismáticos Ruta 15](#633)
+    > Texto que aparece al interactuar con los prismáticos de la Ruta 15.
+
+* [Textos fóssiles](#642)
+    > Información sobre los fósiles de Aerodactyl y Kabutops.
+
+* [Textos Cable Game Link](#654)
+    > Textos que dan información sobre el Cable Game Link y como conectarse a otra Game Boy.
+
+* [Pizarra Escuela](#689)
+    > Textos que aparecen al interactuar con la pizarra de la escuela de Ciudad Verde que informan principalmente sobre los estados Pokémon (dormido, paralizado, envenenado...) y sus efectos.
+
+### Textos 3
+* [a]()
+    > a
 
 * [a]()
     > a
 
+* [a]()
+    > a
+
+* [a]()
+    > a
+
+### Textos 4
+* [a]()
+    > a
+
+* [a]()
+    > a
+
+* [a]()
+    > a
+
+* [a]()
+    > a
+
+### Textos 5
+* [a]()
+    > a
+
+* [a]()
+    > a
+
+* [a]()
+    > a
+
+* [a]()
+    > a
+
+### Textos 6
+* [a]()
+    > a
+
+* [a]()
+    > a
+
+* [a]()
+    > a
+
+* [a]()
+    > a
+
+### Textos 7
 * [a]()
     > a
 
