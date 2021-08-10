@@ -1,6 +1,6 @@
 Aquí encontrarás un índice con enlaces directos a las localizaciones de gráficos del juego.
 
-### **Nota importante:** A la hora de editar o sustituir gráficos es recomendable respetar la profundidad de bits del archivo .png original que se va a sustituir o sobre el que se va a trabajar, pues en algunos casos, si se guarda con una mayor profundidad de bits, puede generar paletas de colores distintas o no deseadas en el juego. Si tu programa de edición de gráficos no te permite especificar la profundidad de bits en el proceso de exportación/guardado, prueba a transformar el archivo con [Image Magick](https://www.imagemagick.org/script/index.php).
+### **Nota importante:** A la hora de editar o sustituir gráficos es recomendable respetar la profundidad de bits del archivo .png original que se va a sustituir o sobre el que se va a trabajar, pues en algunos casos, si se guarda con una mayor profundidad de bits, puede generar paletas de colores distintas o no deseadas en el juego. Si tu programa de edición de gráficos no te permite especificar la profundidad de bits en el proceso de exportación/guardado, prueba a transformar el archivo .png deseado con [Image Magick](https://www.imagemagick.org/script/index.php).
 
 # Índice gráficos
 
