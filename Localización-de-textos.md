@@ -7,6 +7,15 @@ Aquí encontrarás un índice con enlaces directos a las localizaciones de los t
     * [Menú de iniciar juego](https://github.com/illustietor/pokered_SPANISH/wiki/Localizaci%C3%B3n-de-textos#men%C3%BA-de-iniciar-juego)
     * [Discurso OAK](https://github.com/illustietor/pokered_SPANISH/wiki/Localizaci%C3%B3n-de-textos#discurso-oak)
     
+* Textos del juego
+    * [Textos 1]()
+    * [Textos 2]()
+    * [Textos 3]()
+    * [Textos 4]()
+    * [Textos 5]()
+    * [Textos 6]()
+    * [Textos 7]()
+
 * Menús
     * [Tabla de texto](https://github.com/illustietor/pokered_SPANISH/wiki/Localizaci%C3%B3n-de-textos#tabla-de-texto)
     * [START](https://github.com/illustietor/pokered_SPANISH/wiki/Localizaci%C3%B3n-de-textos#start)
@@ -49,6 +58,37 @@ Aquí encontrarás un índice con enlaces directos a las localizaciones de los t
 
 * [Título caja nombres jugador y rival](https://github.com/illustietor/pokered_SPANISH/blob/54004e38762fdc3243499a37e805ce0ae110a426/engine/movie/oak_speech/oak_speech2.asm#L188)
     > En la línea 188 está el texto ("NAME" en inglés) que se coloca encima del menú de selección de nombres.​
+
+***
+# Textos del juego
+
+###Textos 1
+* [Llave magnética](https://github.com/illustietor/pokered_SPANISH/blob/34f65090ba6545a825bfcf8cdf4cfe6989b5be47/data/text/text_1.asm#L1)
+    > Textos relacionados con el uso e interacción de la llave y puertas magnéticas en Sliph S.A.
+
+* [Caña de pescar](https://github.com/illustietor/pokered_SPANISH/blob/34f65090ba6545a825bfcf8cdf4cfe6989b5be47/data/text/text_1.asm#L25)
+    > Textos relacionados con el uso de las cañas de pescar.
+
+* [Se requiere FUERZA](https://github.com/illustietor/pokered_SPANISH/blob/34f65090ba6545a825bfcf8cdf4cfe6989b5be47/data/text/text_1.asm#L50)
+    > Mensaje que aparece al interaccionar con un objeto (roca) que se puede mover usando FUERZA.
+
+* [a]()
+    > a
+
+* [a]()
+    > a
+
+* [a]()
+    > a
+
+* [a]()
+    > a
+
+* [a]()
+    > a
+
+
+
 
 ***
 # Menús
