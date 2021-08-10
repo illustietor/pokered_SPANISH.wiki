@@ -94,85 +94,85 @@ Aquí encontrarás un índice con enlaces directos a las localizaciones de los t
 * [Máquinas del casino](https://github.com/illustietor/pokered_SPANISH/blob/bc6b1b5d56f60b5f7cd8a74a73cfea88db2cda4f/data/text/text_2.asm#L78)
     > Textos que aparecen al interactuar y jugar con las máquinas tragaperras del casino.
 
-* [Estatua Gimnasios Pokémon](https://github.com/illustietor/pokered_SPANISH/blob/bc6b1b5d56f60b5f7cd8a74a73cfea88db2cda4f/data/text/text_2.asm#135)
+* [Estatua Gimnasios Pokémon](https://github.com/illustietor/pokered_SPANISH/blob/bc6b1b5d56f60b5f7cd8a74a73cfea88db2cda4f/data/text/text_2.asm#L135)
     > Texto que aparece al interactuar con las estatuas informativas que hay en los gimnasios Pokémon.
 
-* [NPCs Centros Pokémon](https://github.com/illustietor/pokered_SPANISH/blob/bc6b1b5d56f60b5f7cd8a74a73cfea88db2cda4f/data/text/text_2.asm#163)
+* [NPCs Centros Pokémon](https://github.com/illustietor/pokered_SPANISH/blob/bc6b1b5d56f60b5f7cd8a74a73cfea88db2cda4f/data/text/text_2.asm#L163)
     > Diálogos con personajes que se encuentran dentro de los Centros Pokémon que hay repartidos por la región.
 
-* [Carteles varios](https://github.com/illustietor/pokered_SPANISH/blob/bc6b1b5d56f60b5f7cd8a74a73cfea88db2cda4f/data/text/text_2.asm#302)
+* [Carteles varios](https://github.com/illustietor/pokered_SPANISH/blob/bc6b1b5d56f60b5f7cd8a74a73cfea88db2cda4f/data/text/text_2.asm#L302)
     > Textos al interactuar con ciertos carteles libros/estanterías que dan pistas sobre el juego.
 
-* [Avisos Zona Safari](https://github.com/illustietor/pokered_SPANISH/blob/bc6b1b5d56f60b5f7cd8a74a73cfea88db2cda4f/data/text/text_2.asm#331)
+* [Avisos Zona Safari](https://github.com/illustietor/pokered_SPANISH/blob/bc6b1b5d56f60b5f7cd8a74a73cfea88db2cda4f/data/text/text_2.asm#L331)
     > Avisos que aparecen una vez se termina el tiempo en la Zona Safari.
 
-* [Acertijos Blaine](https://github.com/illustietor/pokered_SPANISH/blob/bc6b1b5d56f60b5f7cd8a74a73cfea88db2cda4f/data/text/text_2.asm#345)
+* [Acertijos Blaine](https://github.com/illustietor/pokered_SPANISH/blob/bc6b1b5d56f60b5f7cd8a74a73cfea88db2cda4f/data/text/text_2.asm#L345)
     > Acertijos del Gimnasio Pokémon de Blaine en Isla Canela.
 
-* [Ordenador Bill](https://github.com/illustietor/pokered_SPANISH/blob/bc6b1b5d56f60b5f7cd8a74a73cfea88db2cda4f/data/text/text_2.asm#427)
+* [Ordenador Bill](https://github.com/illustietor/pokered_SPANISH/blob/bc6b1b5d56f60b5f7cd8a74a73cfea88db2cda4f/data/text/text_2.asm#L427)
     > Textos que aparecen al interactuar con el ordenador que hay en la casa de Bill.
 
-* [Ordenador Oak](https://github.com/illustietor/pokered_SPANISH/blob/bc6b1b5d56f60b5f7cd8a74a73cfea88db2cda4f/data/text/text_2.asm#451)
+* [Ordenador Oak](https://github.com/illustietor/pokered_SPANISH/blob/bc6b1b5d56f60b5f7cd8a74a73cfea88db2cda4f/data/text/text_2.asm#L451)
     > Textos que aparecen al interactuar con el ordenador en el laboratorio del Prof. Oak.
 
-* [Monedero y casino](https://github.com/illustietor/pokered_SPANISH/blob/bc6b1b5d56f60b5f7cd8a74a73cfea88db2cda4f/data/text/text_2.asm#484)
+* [Monedero y casino](https://github.com/illustietor/pokered_SPANISH/blob/bc6b1b5d56f60b5f7cd8a74a73cfea88db2cda4f/data/text/text_2.asm#L484)
     > Textos relacionados con las fichas de juego del casino y otras cosas del casino.
 
-* [Cuadernos](https://github.com/illustietor/pokered_SPANISH/blob/bc6b1b5d56f60b5f7cd8a74a73cfea88db2cda4f/data/text/text_2.asm#513)
+* [Cuadernos](https://github.com/illustietor/pokered_SPANISH/blob/bc6b1b5d56f60b5f7cd8a74a73cfea88db2cda4f/data/text/text_2.asm#L513)
     > Textos que aparecen al leer diversos cuadernos de papel en el juego.
 
-* [Cartel Dojo](https://github.com/illustietor/pokered_SPANISH/blob/bc6b1b5d56f60b5f7cd8a74a73cfea88db2cda4f/data/text/text_2.asm#615)
+* [Cartel Dojo](https://github.com/illustietor/pokered_SPANISH/blob/bc6b1b5d56f60b5f7cd8a74a73cfea88db2cda4f/data/text/text_2.asm#L615)
     > Cartel Dojo.
 
-* [Cartel Meseta Añil](https://github.com/illustietor/pokered_SPANISH/blob/bc6b1b5d56f60b5f7cd8a74a73cfea88db2cda4f/data/text/text_2.asm#619)
+* [Cartel Meseta Añil](https://github.com/illustietor/pokered_SPANISH/blob/bc6b1b5d56f60b5f7cd8a74a73cfea88db2cda4f/data/text/text_2.asm#L619)
     > Cartel Meseta Añil.
 
-* [Super Nintendo](https://github.com/illustietor/pokered_SPANISH/blob/bc6b1b5d56f60b5f7cd8a74a73cfea88db2cda4f/data/text/text_2.asm#625)
+* [Super Nintendo](https://github.com/illustietor/pokered_SPANISH/blob/bc6b1b5d56f60b5f7cd8a74a73cfea88db2cda4f/data/text/text_2.asm#L625)
     > Texto que aparece al interactuar con una SNES.
 
-* [Prismáticos Ruta 15](https://github.com/illustietor/pokered_SPANISH/blob/bc6b1b5d56f60b5f7cd8a74a73cfea88db2cda4f/data/text/text_2.asm#633)
+* [Prismáticos Ruta 15](https://github.com/illustietor/pokered_SPANISH/blob/bc6b1b5d56f60b5f7cd8a74a73cfea88db2cda4f/data/text/text_2.asm#L633)
     > Texto que aparece al interactuar con los prismáticos de la Ruta 15.
 
-* [Textos fóssiles](https://github.com/illustietor/pokered_SPANISH/blob/bc6b1b5d56f60b5f7cd8a74a73cfea88db2cda4f/data/text/text_2.asm#642)
+* [Textos fóssiles](https://github.com/illustietor/pokered_SPANISH/blob/bc6b1b5d56f60b5f7cd8a74a73cfea88db2cda4f/data/text/text_2.asm#L642)
     > Información sobre los fósiles de Aerodactyl y Kabutops.
 
-* [Textos Cable Game Link](https://github.com/illustietor/pokered_SPANISH/blob/bc6b1b5d56f60b5f7cd8a74a73cfea88db2cda4f/data/text/text_2.asm#654)
+* [Textos Cable Game Link](https://github.com/illustietor/pokered_SPANISH/blob/bc6b1b5d56f60b5f7cd8a74a73cfea88db2cda4f/data/text/text_2.asm#L654)
     > Textos que dan información sobre el Cable Game Link y como conectarse a otra Game Boy.
 
-* [Pizarra Escuela](https://github.com/illustietor/pokered_SPANISH/blob/bc6b1b5d56f60b5f7cd8a74a73cfea88db2cda4f/data/text/text_2.asm#689)
+* [Pizarra Escuela](https://github.com/illustietor/pokered_SPANISH/blob/bc6b1b5d56f60b5f7cd8a74a73cfea88db2cda4f/data/text/text_2.asm#L689)
     > Textos que aparecen al interactuar con la pizarra de la escuela de Ciudad Verde que informan principalmente sobre los estados Pokémon (dormido, paralizado, envenenado...) y sus efectos.
 
-* [Papeleras Gimnasio Lt. Surge](https://github.com/illustietor/pokered_SPANISH/blob/bc6b1b5d56f60b5f7cd8a74a73cfea88db2cda4f/data/text/text_2.asm#773)
+* [Papeleras Gimnasio Lt. Surge](https://github.com/illustietor/pokered_SPANISH/blob/bc6b1b5d56f60b5f7cd8a74a73cfea88db2cda4f/data/text/text_2.asm#L773)
     > Textos que aparecen al interactuar con las papeleras del gimnasio de Lt. Surge.
 
-* [Objetos y fichas ocultas](https://github.com/illustietor/pokered_SPANISH/blob/bc6b1b5d56f60b5f7cd8a74a73cfea88db2cda4f/data/text/text_2.asm#811)
+* [Objetos y fichas ocultas](https://github.com/illustietor/pokered_SPANISH/blob/bc6b1b5d56f60b5f7cd8a74a73cfea88db2cda4f/data/text/text_2.asm#L811)
     > Textos que aparecen al encontrar objetos o fichas ocultas en el suelo.
 
-* [Estatuas Meseta Añil](https://github.com/illustietor/pokered_SPANISH/blob/bc6b1b5d56f60b5f7cd8a74a73cfea88db2cda4f/data/text/text_2.asm#847)
+* [Estatuas Meseta Añil](https://github.com/illustietor/pokered_SPANISH/blob/bc6b1b5d56f60b5f7cd8a74a73cfea88db2cda4f/data/text/text_2.asm#L847)
     > Textos que pueden leerse en las estatuas de la Meseta Añil.
 
-* [Más carteles varios](https://github.com/illustietor/pokered_SPANISH/blob/bc6b1b5d56f60b5f7cd8a74a73cfea88db2cda4f/data/text/text_2.asm#865)
+* [Más carteles varios](https://github.com/illustietor/pokered_SPANISH/blob/bc6b1b5d56f60b5f7cd8a74a73cfea88db2cda4f/data/text/text_2.asm#L865)
     > ?
 
-* [Safari Balls agotadas](https://github.com/illustietor/pokered_SPANISH/blob/bc6b1b5d56f60b5f7cd8a74a73cfea88db2cda4f/data/text/text_2.asm#891)
+* [Safari Balls agotadas](https://github.com/illustietor/pokered_SPANISH/blob/bc6b1b5d56f60b5f7cd8a74a73cfea88db2cda4f/data/text/text_2.asm#L891)
     > Aviso del safari al agotarse las safari balls.
 
-* [Textos en batalla](https://github.com/illustietor/pokered_SPANISH/blob/bc6b1b5d56f60b5f7cd8a74a73cfea88db2cda4f/data/text/text_2.asm#898)
+* [Textos en batalla](https://github.com/illustietor/pokered_SPANISH/blob/bc6b1b5d56f60b5f7cd8a74a73cfea88db2cda4f/data/text/text_2.asm#L898)
     > Textos informativos que aparecen en las batallas.
 
-* [Texto diálogos de menú](https://github.com/illustietor/pokered_SPANISH/blob/bc6b1b5d56f60b5f7cd8a74a73cfea88db2cda4f/data/text/text_2.asm#1439)
+* [Texto diálogos de menú](https://github.com/illustietor/pokered_SPANISH/blob/bc6b1b5d56f60b5f7cd8a74a73cfea88db2cda4f/data/text/text_2.asm#L1439)
     > Las preguntas y textos que acompañan los menús emergentes de selección de opciones.
 
-* [Utiizando objetos de recuperación](https://github.com/illustietor/pokered_SPANISH/blob/bc6b1b5d56f60b5f7cd8a74a73cfea88db2cda4f/data/text/text_2.asm#1473)
+* [Utiizando objetos de recuperación](https://github.com/illustietor/pokered_SPANISH/blob/bc6b1b5d56f60b5f7cd8a74a73cfea88db2cda4f/data/text/text_2.asm#L1473)
     > Textos que aparecen al usar objetos que recuperan PS o el estado de los Pokémon.
 
-* [Diálogos PC](https://github.com/illustietor/pokered_SPANISH/blob/bc6b1b5d56f60b5f7cd8a74a73cfea88db2cda4f/data/text/text_2.asm#1536)
+* [Diálogos PC](https://github.com/illustietor/pokered_SPANISH/blob/bc6b1b5d56f60b5f7cd8a74a73cfea88db2cda4f/data/text/text_2.asm#L1536)
     > Textos que aparecen al interactual con los menús del PC.
 
-* [Diálogos cambio de fichas](https://github.com/illustietor/pokered_SPANISH/blob/bc6b1b5d56f60b5f7cd8a74a73cfea88db2cda4f/data/text/text_2.asm#1732)
+* [Diálogos cambio de fichas](https://github.com/illustietor/pokered_SPANISH/blob/bc6b1b5d56f60b5f7cd8a74a73cfea88db2cda4f/data/text/text_2.asm#L1732)
     > Diálogos en la ventanilla de canjear fichas del casino por premios.
 
-* [PC OAK](https://github.com/illustietor/pokered_SPANISH/blob/bc6b1b5d56f60b5f7cd8a74a73cfea88db2cda4f/data/text/text_2.asm#1773)
+* [PC OAK](https://github.com/illustietor/pokered_SPANISH/blob/bc6b1b5d56f60b5f7cd8a74a73cfea88db2cda4f/data/text/text_2.asm#L1773)
     > Analisis de la PokéDex por Oak a través del PC.
 
 ### Textos 3
