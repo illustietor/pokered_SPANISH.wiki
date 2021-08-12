@@ -176,8 +176,24 @@ Aquí encontrarás un índice con enlaces directos a las localizaciones de los t
     > Analisis de la PokéDex por Oak a través del PC.
 
 ### Textos 3
-* [?]()
-    > ?
+* [Datos guardados](https://github.com/illustietor/pokered_SPANISH/blob/e2f97e7ade372dbc097af27bfa96370bb4eaf4a2/data/text/text_3.asm#L1)
+    > Textos relacionados con la gestión de datos guardados de la partida.
+
+* [Evolución Pokémon](https://github.com/illustietor/pokered_SPANISH/blob/e2f97e7ade372dbc097af27bfa96370bb4eaf4a2/data/text/text_3.asm#L37)
+    > Textos relacionados con la evolución Pokñemon.
+
+* [Estados en combate](https://github.com/illustietor/pokered_SPANISH/blob/e2f97e7ade372dbc097af27bfa96370bb4eaf4a2/data/text/text_3.asm#L64)
+    > Diálogos en combate que informan del cambio de estado del Pokémon.
+
+* [Subir o bajar stat en combate](https://github.com/illustietor/pokered_SPANISH/blob/e2f97e7ade372dbc097af27bfa96370bb4eaf4a2/data/text/text_3.asm#L99)
+    > Textos que alertan de cuanto sube o baja un stat de un pokémon como efecto de un movimiento en combate.
+
+* [Interrupción combate](https://github.com/illustietor/pokered_SPANISH/blob/e2f97e7ade372dbc097af27bfa96370bb4eaf4a2/data/text/text_3.asm#L131)
+    > Textos relacionados con huir o interrumpir un combate.
+
+* [Descripción movimientos y acciones en combate](https://github.com/illustietor/pokered_SPANISH/blob/e2f97e7ade372dbc097af27bfa96370bb4eaf4a2/data/text/text_3.asm#L150)
+    > Textos que describen en combate movimientos o acciones complejas o con características especiales.
+
 
 ### Textos 4
 * [?]()
