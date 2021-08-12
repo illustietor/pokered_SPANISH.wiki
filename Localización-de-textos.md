@@ -196,8 +196,26 @@ Aquí encontrarás un índice con enlaces directos a las localizaciones de los t
 
 
 ### Textos 4
-* [?]()
-    > ?
+* [Saludo dependiente tienda](https://github.com/illustietor/pokered_SPANISH/blob/85d5452825dbb5aa89bd5d631818eda8d8913c47/data/text/text_4.asm#L1)
+    > Diálogo de apertura al hablar con el dependiente de cualquier tienda.
+
+* [Perder combate](https://github.com/illustietor/pokered_SPANISH/blob/85d5452825dbb5aa89bd5d631818eda8d8913c47/data/text/text_4.asm#L6)
+    > Textos de pokémon debilitados y desmayarse al perder un combate.
+
+* [Repelente agotado](https://github.com/illustietor/pokered_SPANISH/blob/85d5452825dbb5aa89bd5d631818eda8d8913c47/data/text/text_4.asm#L22)
+    > Aviso de que el repelente que estabas usando se ha agotado.
+
+* [Diálogos dependiente tienda](https://github.com/illustietor/pokered_SPANISH/blob/85d5452825dbb5aa89bd5d631818eda8d8913c47/data/text/text_4.asm#L28)
+    > Diversos diálogos de la compra/venta con el dependiente de la tienda.
+
+* [Aprendizaje de movimientos](https://github.com/illustietor/pokered_SPANISH/blob/85d5452825dbb5aa89bd5d631818eda8d8913c47/data/text/text_4.asm#L88)
+    > Textos que aparecen cuando un pokémon aprende un movimiento nuevo.
+
+* [Diálogos enfermera Centro Pokémon](https://github.com/illustietor/pokered_SPANISH/blob/85d5452825dbb5aa89bd5d631818eda8d8913c47/data/text/text_4.asm#L166)
+    > Diálogos de cuando te atiende la enfermera del centro pokémon para curar a tus pokémon.
+
+* [Diálogos Cable Club](https://github.com/illustietor/pokered_SPANISH/blob/85d5452825dbb5aa89bd5d631818eda8d8913c47/data/text/text_4.asm#L197)
+    > Diálogos con la dependiente del Cable Club en los centros Pokémon.
 
 ### Textos 5
 * [?]()
