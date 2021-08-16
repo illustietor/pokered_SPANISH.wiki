@@ -218,8 +218,35 @@ Aquí encontrarás un índice con enlaces directos a las localizaciones de los t
     > Diálogos con la dependiente del Cable Club en los centros Pokémon.
 
 ### Textos 5
-* [?]()
-    > ?
+* [Salir/Conectar Cable Club](https://github.com/illustietor/pokered_SPANISH/blob/4bb01d4ee262c624ccc5b8974e628af19e9f8dc0/data/text/text_5.asm#L1)
+    > Mensajes al cerrar o conectar con el Cable Club.
+
+* [Usar Fuerza](https://github.com/illustietor/pokered_SPANISH/blob/4bb01d4ee262c624ccc5b8974e628af19e9f8dc0/data/text/text_5.asm#L12)
+    > Mensajes que aparecen al usar el MO Fuerza sobre una roca.
+
+* [Corriente rápida](https://github.com/illustietor/pokered_SPANISH/blob/4bb01d4ee262c624ccc5b8974e628af19e9f8dc0/data/text/text_5.asm#L24)
+    > Texto que aparece (creo) al intentar hacer SURF sobre agua con corriente (Islas Espuma).
+
+* [Usar Destello](https://github.com/illustietor/pokered_SPANISH/blob/4bb01d4ee262c624ccc5b8974e628af19e9f8dc0/data/text/text_5.asm#L35)
+    > Texto al usar el MO Destello fuera de combate para iluminar una cueva oscura.
+
+* [Volver último Centro Pokémon](https://github.com/illustietor/pokered_SPANISH/blob/4bb01d4ee262c624ccc5b8974e628af19e9f8dc0/data/text/text_5.asm#L41)
+    > Texto que aparece al volver al último Centro Pokémon mediante Teletransporte.
+
+* [No puede usar Teletransporte/Vuelo](https://github.com/illustietor/pokered_SPANISH/blob/4bb01d4ee262c624ccc5b8974e628af19e9f8dc0/data/text/text_5.asm#L46)
+    > Mensajes que aparecen al usar Teletransporte o Vuelo en un lugar donde no resulta efecto.
+
+* [Se requiere medalla](https://github.com/illustietor/pokered_SPANISH/blob/4bb01d4ee262c624ccc5b8974e628af19e9f8dc0/data/text/text_5.asm#L64)
+    > Mensaje al intentar usar un MO cuando aun no tienes la medalla necesaria (?)
+
+* [No puedes...](https://github.com/illustietor/pokered_SPANISH/blob/4bb01d4ee262c624ccc5b8974e628af19e9f8dc0/data/text/text_5.asm#L70)
+    > Mensajes de "no puedes" hacer X cosa.
+
+* [Obtener Pokémon](https://github.com/illustietor/pokered_SPANISH/blob/4bb01d4ee262c624ccc5b8974e628af19e9f8dc0/data/text/text_5.asm#L80)
+    > Mensaje al obtener un nuevo Pokémon (no salvaje) y mandarlo al PC por falta de espacio.
+
+* [Caja Pokémon PC llena](https://github.com/illustietor/pokered_SPANISH/blob/4bb01d4ee262c624ccc5b8974e628af19e9f8dc0/data/text/text_5.asm#L99)
+    > Advertencia de que no queda espacio en el PC para más Pokémon.
 
 ### Textos 6
 * [?]()
