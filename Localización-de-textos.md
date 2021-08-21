@@ -277,8 +277,14 @@ Aquí encontrarás un índice con enlaces directos a las localizaciones de los t
     > Textos de advertencia que te indican por qué no puedes usar cierto objeto en determinado lugar o momento.
 
 ### Textos 7
-* [?]()
-    > ?
+* [Interactuar objetos](https://github.com/illustietor/pokered_SPANISH/blob/5a1ec6e08fc27850c7fe6f498c2b5a159d4f9149/data/text/text_7.asm#L1)
+    > Mensajes que salen al usar o querer tirar objetos en general o al usar la bicicleta.
+
+* [Intercambio Pokémon](https://github.com/illustietor/pokered_SPANISH/blob/5a1ec6e08fc27850c7fe6f498c2b5a159d4f9149/data/text/text_7.asm#L58)
+    > Textos relacionados con los interacambios Pokémon con NPCs del juego.
+
+* [Usar Corte](https://github.com/illustietor/pokered_SPANISH/blob/5a1ec6e08fc27850c7fe6f498c2b5a159d4f9149/data/text/text_7.asm#L191)
+    > Textos que aparecen al usar CORTE fuera de combate.
 
 ***
 # Menús
