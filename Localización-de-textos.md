@@ -249,14 +249,32 @@ Aquí encontrarás un índice con enlaces directos a las localizaciones de los t
     > Advertencia de que no queda espacio en el PC para más Pokémon.
 
 ### Textos 6
-* [?]()
-    > ?
+* [Utilizar pokeballs](https://github.com/illustietor/pokered_SPANISH/blob/7c9737f85fd99f5ac41c22679a9472e897d4879a/data/text/text_6.asm#L1)
+    > Textos que aparecen tras utilizar una pokeball contra un Pokémon salvaje.
 
-* [?]()
-    > ?
+* [Utilizar SURF](https://github.com/illustietor/pokered_SPANISH/blob/7c9737f85fd99f5ac41c22679a9472e897d4879a/data/text/text_6.asm#L61)
+    > Textos relacionados con utilizar el SURF fuera de combate para nadar.
 
-* [?]()
-    > ?
+* [Utilizar vitaminas sobre un Pokémon](https://github.com/illustietor/pokered_SPANISH/blob/7c9737f85fd99f5ac41c22679a9472e897d4879a/data/text/text_6.asm#L73)
+    > Textos que aparecen al usar vitaminas (hierro, proteínas...) sobre un Pokémon del equipo.
+
+* [Lanzar cebo/roca en el Safari](https://github.com/illustietor/pokered_SPANISH/blob/7c9737f85fd99f5ac41c22679a9472e897d4879a/data/text/text_6.asm#L86)
+    > Textos que aparecen al lanzar un cebo o roca a un Pokémon salvaje en la Zona Safari.
+
+* [Tocar Pokéflauta](https://github.com/illustietor/pokered_SPANISH/blob/7c9737f85fd99f5ac41c22679a9472e897d4879a/data/text/text_6.asm#L96)
+    > Textos que aparecen al tocar la Pokéflauta.
+
+* [Usar buscaobjetos](https://github.com/illustietor/pokered_SPANISH/blob/7c9737f85fd99f5ac41c22679a9472e897d4879a/data/text/text_6.asm#L121)
+    > Textos que aparecen al usar el Buscaobjetos.
+
+* [Aumentar/Restaurar PP](https://github.com/illustietor/pokered_SPANISH/blob/7c9737f85fd99f5ac41c22679a9472e897d4879a/data/text/text_6.asm#L134)
+    > Textos relacionados con el aumento o recuperación de los PP del ataque de un Pokémon.
+
+* [Enseñar MT/MO](https://github.com/illustietor/pokered_SPANISH/blob/7c9737f85fd99f5ac41c22679a9472e897d4879a/data/text/text_6.asm#L161)
+    > Textos relacionados al usar un MT/MO para enseñárselo a un Pokémon.
+
+* [No puedes usar objeto](https://github.com/illustietor/pokered_SPANISH/blob/7c9737f85fd99f5ac41c22679a9472e897d4879a/data/text/text_6.asm#L195)
+    > Textos de advertencia que te indican por qué no puedes usar cierto objeto en determinado lugar o momento.
 
 ### Textos 7
 * [?]()
