@@ -39,8 +39,8 @@ Aquí encontrarás un índice con enlaces directos a las localizaciones de los t
     * [Caracteres de texto personalizados](https://github.com/illustietor/pokered_SPANISH/wiki/Localizaci%C3%B3n-de-textos#caracteres-de-texto-personalizados)
     * [Lista de objetos](https://github.com/illustietor/pokered_SPANISH/wiki/Localizaci%C3%B3n-de-textos#lista-de-objetos)
     * [Créditos finales](https://github.com/illustietor/pokered_SPANISH/wiki/Localizaci%C3%B3n-de-textos#cr%C3%A9ditos-finales)
-    * [Diploma Game Freak]
-    * [ID Entrenador]
+    * [Diploma Game Freak](https://github.com/illustietor/pokered_SPANISH/wiki/Localizaci%C3%B3n-de-textos#diploma-game-freak)
+    * [ID Entrenador](https://github.com/illustietor/pokered_SPANISH/wiki/Localizaci%C3%B3n-de-textos#id-entrenador)
 
 
 ***
