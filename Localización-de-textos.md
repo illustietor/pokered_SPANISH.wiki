@@ -40,6 +40,7 @@ Aquí encontrarás un índice con enlaces directos a las localizaciones de los t
     * [Lista de objetos](https://github.com/illustietor/pokered_SPANISH/wiki/Localizaci%C3%B3n-de-textos#lista-de-objetos)
     * [Créditos finales](https://github.com/illustietor/pokered_SPANISH/wiki/Localizaci%C3%B3n-de-textos#cr%C3%A9ditos-finales)
     * [Diploma Game Freak]
+    * [ID Entrenador]
 
 
 ***
@@ -328,6 +329,8 @@ Aquí encontrarás un índice con enlaces directos a las localizaciones de los t
         > Menú para seleccionar qué acción quieres realizar en el PC del JUGADOR.
     * [PC DE OAK]
         > ?
+    * [Cajas PC](https://github.com/illustietor/pokered_SPANISH/blob/bd57c24dc9173e771e15b13fd80c3436f2dc2370/engine/menus/save.asm#L496)
+        > Menú de selecciín de la caja del PC.
 
 * [HALL DE FAMA N.](https://github.com/illustietor/pokered_SPANISH/blob/e034fdf3047ca0fd3de0443544afffc215ff002b/engine/menus/league_pc.asm#L116)
     > Creo que es el texto que acompaña al número del hall de la fama en el menú del PC.
@@ -347,6 +350,19 @@ Aquí encontrarás un índice con enlaces directos a las localizaciones de los t
 
 * [SÍ / NO](https://github.com/illustietor/pokered_SPANISH/blob/54004e38762fdc3243499a37e805ce0ae110a426/data/yes_no_menu_strings.asm#L20)
     > Menús de "NO / SÍ", "Sí / NO", "TRATO / SALIR" y "CURAR / SALIR". Las de "NORTH-WEST", "SOUTH-EAST" y "NORTH-EAST" no las he traducido ya que en el binario de la ROM española tampoco lo están.​
+
+*[Premios casino](https://github.com/illustietor/pokered_SPANISH/blob/bd57c24dc9173e771e15b13fd80c3436f2dc2370/engine/events/prize_menu.asm#L167)
+    > ?
+
+*[Máquina expendedora](https://github.com/illustietor/pokered_SPANISH/blob/bd57c24dc9173e771e15b13fd80c3436f2dc2370/engine/events/vending_machine.asm#L87)
+    > Menú para comprar bebidas en la máquina expendedora de la azotea del centro comercial de Azulona.
+
+*[Menús equipo](https://github.com/illustietor/pokered_SPANISH/blob/bd57c24dc9173e771e15b13fd80c3436f2dc2370/engine/menus/party_menu.asm#L110)
+    > Menús de "PUEDE/NO PUEDE" aprender movimiento o evolucionar por piedra.
+
+*[Menú pokédex](https://github.com/illustietor/pokered_SPANISH/blob/bd57c24dc9173e771e15b13fd80c3436f2dc2370/engine/menus/pokedex.asm#L362)
+    > Menú y textos de la Pokédex.
+
 
 ***
 # Pokémon
@@ -416,3 +432,7 @@ Aquí encontrarás un índice con enlaces directos a las localizaciones de los t
 ### Diploma Game Freak
 * [Diploma Game Freak](https://github.com/illustietor/pokered_SPANISH/blob/bd57c24dc9173e771e15b13fd80c3436f2dc2370/engine/events/diploma.asm)
     > Diploma que te entregan los trabajadores de Game Freak al completar la Pokédex.
+
+### ID Entrenador
+* [ID Entrenador](https://github.com/illustietor/pokered_SPANISH/blob/bd57c24dc9173e771e15b13fd80c3436f2dc2370/engine/menus/start_sub_menus.asm#L571)
+    > Información que aparece en la tarjeta de entrenador del jugador.
