@@ -32,6 +32,9 @@ Aquí encontrarás un índice con enlaces directos a las localizaciones de los t
 * Entrenadores
     * [Nombres entrenadores](https://github.com/illustietor/pokered_SPANISH/wiki/Localizaci%C3%B3n-de-textos#nombres-entrenadores)
 
+* Localizaciones
+    * [Lista localizaciones]()
+
 * Otros
     * [Caracteres de texto personalizados](https://github.com/illustietor/pokered_SPANISH/wiki/Localizaci%C3%B3n-de-textos#caracteres-de-texto-personalizados)
     * [Lista de objetos](https://github.com/illustietor/pokered_SPANISH/wiki/Localizaci%C3%B3n-de-textos#lista-de-objetos)
@@ -372,6 +375,13 @@ Aquí encontrarás un índice con enlaces directos a las localizaciones de los t
     > Tipos de entrenadores Pokémon y nombres de entrenadores importantes (líderes de gimnasio, alto mando...).
 * [Punteros nombres entrenadores](https://github.com/illustietor/pokered_SPANISH/blob/54004e38762fdc3243499a37e805ce0ae110a426/data/trainers/names.asm)
     > Tipos de entrenadores (otra vez). Ni idea para que sirve esta lista otra vez, pero yo la traduzco tambien por si acaso.
+
+***
+# Localizaciones
+
+###Lista localizaciones
+* [Lista nombre localizaciones](https://github.com/illustietor/pokered_SPANISH/blob/74f97075b7d513c6857651fe17251c37025d08ba/data/maps/names.asm)
+    > Lista con todos los nombres de todos los pueblos, ciudades, cuevas, rutas, etc... del juego.
 
 ***
 # Otros
