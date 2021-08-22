@@ -27,7 +27,7 @@ Aquí encontrarás un índice con enlaces directos a las localizaciones de los t
     * [Nombres Pokémon](https://github.com/illustietor/pokered_SPANISH/wiki/Localizaci%C3%B3n-de-textos#nombres-pok%C3%A9mon)
     * [Tipos Pokémon](https://github.com/illustietor/pokered_SPANISH/wiki/Localizaci%C3%B3n-de-textos#tipos-pok%C3%A9mon)
     * [Movimientos Pokémon](https://github.com/illustietor/pokered_SPANISH/wiki/Localizaci%C3%B3n-de-textos#movimientos-pok%C3%A9mon)
-    * [Pokémon intercambiados]()
+    * [Pokémon intercambiados](https://github.com/illustietor/pokered_SPANISH/wiki/Localizaci%C3%B3n-de-textos#pok%C3%A9mon-intercambiados)
 
 * Entrenadores
     * [Nombres entrenadores](https://github.com/illustietor/pokered_SPANISH/wiki/Localizaci%C3%B3n-de-textos#nombres-entrenadores)
@@ -362,7 +362,7 @@ Aquí encontrarás un índice con enlaces directos a las localizaciones de los t
     > Nombre de los movimientos que pueden usarse fuera de combate en el menú del equipo Pokémon.
 
 ### Pokémon intercambiados
-*[Pokémon intercambiados](https://github.com/illustietor/pokered_SPANISH/blob/a48c50ed4f6345618ee24da09072ab1f6f35cc56/data/events/trades.asm)
+* [Pokémon intercambiados](https://github.com/illustietor/pokered_SPANISH/blob/a48c50ed4f6345618ee24da09072ab1f6f35cc56/data/events/trades.asm)
     > Lista de los pokémon que intercambiables en el juego, por cuales se intercambian, tipo de diálogo y mote del pokémon.
 ***
 # Entrenadores
