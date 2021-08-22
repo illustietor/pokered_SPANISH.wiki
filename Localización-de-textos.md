@@ -33,7 +33,7 @@ Aquí encontrarás un índice con enlaces directos a las localizaciones de los t
     * [Nombres entrenadores](https://github.com/illustietor/pokered_SPANISH/wiki/Localizaci%C3%B3n-de-textos#nombres-entrenadores)
 
 * Localizaciones
-    * [Lista localizaciones]()
+    * [Lista localizaciones](https://github.com/illustietor/pokered_SPANISH/wiki/Localizaci%C3%B3n-de-textos#lista-localizaciones)
 
 * Otros
     * [Caracteres de texto personalizados](https://github.com/illustietor/pokered_SPANISH/wiki/Localizaci%C3%B3n-de-textos#caracteres-de-texto-personalizados)
