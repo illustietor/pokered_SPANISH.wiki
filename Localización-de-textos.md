@@ -34,6 +34,8 @@ Aquí encontrarás un índice con enlaces directos a las localizaciones de los t
 * Otros
     * [Caracteres de texto personalizados](https://github.com/illustietor/pokered_SPANISH/wiki/Localizaci%C3%B3n-de-textos#caracteres-de-texto-personalizados)
     * [Lista de objetos](https://github.com/illustietor/pokered_SPANISH/wiki/Localizaci%C3%B3n-de-textos#lista-de-objetos)
+    * [Créditos finales](https://github.com/illustietor/pokered_SPANISH/wiki/Localizaci%C3%B3n-de-textos#créditos finales)
+
 
 ***
 # Inicio del juego
@@ -387,3 +389,11 @@ Aquí encontrarás un índice con enlaces directos a las localizaciones de los t
 ### Lista de objetos
 * [Lista de objetos + pisos del ascensor](https://github.com/illustietor/pokered_SPANISH/blob/e034fdf3047ca0fd3de0443544afffc215ff002b/data/items/names.asm)
     > Lista con los nombres de todos los objetos del juego (algunos incluso que no llegan a usarse). También incluye el nombre de los pisos (sótano, planta baja...) del menú del ascensor.
+
+### Créditos finales
+* [Créditos texto](https://github.com/illustietor/pokered_SPANISH/blob/82235ae2172f01ff1cb93737e41bf72f05f67e24/data/credits/credits_text.asm)
+    > Nombres y puestos de trabajo que aparecen en los créditos.
+* [Créditos orden](https://github.com/illustietor/pokered_SPANISH/blob/82235ae2172f01ff1cb93737e41bf72f05f67e24/data/credits/credits_order.asm)
+    > Código que determina cómo y en qué orden aparecen los créditos al final (ideal si se quiere añadir, editar o eliminar algún bloque).
+* [Constantes créditos](https://github.com/illustietor/pokered_SPANISH/blob/82235ae2172f01ff1cb93737e41bf72f05f67e24/constants/credits_constants.asm)
+    > Direcciones en la memoria de los textos que se cargarán en los créditos. Solo es necesario editarlo en caso de cambiar el nombre o el orden de las constantes (no la cadena de caracteres que contienen).
