@@ -379,7 +379,7 @@ Aquí encontrarás un índice con enlaces directos a las localizaciones de los t
 ***
 # Localizaciones
 
-###Lista localizaciones
+### Lista localizaciones
 * [Lista nombre localizaciones](https://github.com/illustietor/pokered_SPANISH/blob/74f97075b7d513c6857651fe17251c37025d08ba/data/maps/names.asm)
     > Lista con todos los nombres de todos los pueblos, ciudades, cuevas, rutas, etc... del juego.
 
