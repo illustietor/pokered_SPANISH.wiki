@@ -39,6 +39,7 @@ Aquí encontrarás un índice con enlaces directos a las localizaciones de los t
     * [Caracteres de texto personalizados](https://github.com/illustietor/pokered_SPANISH/wiki/Localizaci%C3%B3n-de-textos#caracteres-de-texto-personalizados)
     * [Lista de objetos](https://github.com/illustietor/pokered_SPANISH/wiki/Localizaci%C3%B3n-de-textos#lista-de-objetos)
     * [Créditos finales](https://github.com/illustietor/pokered_SPANISH/wiki/Localizaci%C3%B3n-de-textos#cr%C3%A9ditos-finales)
+    * [Diploma Game Freak]
 
 
 ***
@@ -411,3 +412,7 @@ Aquí encontrarás un índice con enlaces directos a las localizaciones de los t
     > Código que determina cómo y en qué orden aparecen los créditos al final (ideal si se quiere añadir, editar o eliminar algún bloque).
 * [Constantes créditos](https://github.com/illustietor/pokered_SPANISH/blob/82235ae2172f01ff1cb93737e41bf72f05f67e24/constants/credits_constants.asm)
     > Direcciones en la memoria de los textos que se cargarán en los créditos. Solo es necesario editarlo en caso de cambiar el nombre o el orden de las constantes (no la cadena de caracteres que contienen).
+
+### Diploma Game Freak
+* [Diploma Game Freak] (https://github.com/illustietor/pokered_SPANISH/blob/bd57c24dc9173e771e15b13fd80c3436f2dc2370/engine/events/diploma.asm)
+    > Diploma que te entregan los trabajadores de Game Freak al completar la Pokédex.
