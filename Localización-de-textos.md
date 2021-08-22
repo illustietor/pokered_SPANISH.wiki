@@ -414,5 +414,5 @@ Aquí encontrarás un índice con enlaces directos a las localizaciones de los t
     > Direcciones en la memoria de los textos que se cargarán en los créditos. Solo es necesario editarlo en caso de cambiar el nombre o el orden de las constantes (no la cadena de caracteres que contienen).
 
 ### Diploma Game Freak
-* [Diploma Game Freak] (https://github.com/illustietor/pokered_SPANISH/blob/bd57c24dc9173e771e15b13fd80c3436f2dc2370/engine/events/diploma.asm)
+* [Diploma Game Freak](https://github.com/illustietor/pokered_SPANISH/blob/bd57c24dc9173e771e15b13fd80c3436f2dc2370/engine/events/diploma.asm)
     > Diploma que te entregan los trabajadores de Game Freak al completar la Pokédex.
