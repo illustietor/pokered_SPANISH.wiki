@@ -34,7 +34,7 @@ Aquí encontrarás un índice con enlaces directos a las localizaciones de los t
 * Otros
     * [Caracteres de texto personalizados](https://github.com/illustietor/pokered_SPANISH/wiki/Localizaci%C3%B3n-de-textos#caracteres-de-texto-personalizados)
     * [Lista de objetos](https://github.com/illustietor/pokered_SPANISH/wiki/Localizaci%C3%B3n-de-textos#lista-de-objetos)
-    * [Créditos finales](https://github.com/illustietor/pokered_SPANISH/wiki/Localizaci%C3%B3n-de-textos/_edit#cr%C3%A9ditos-finales)
+    * [Créditos finales](https://github.com/illustietor/pokered_SPANISH/wiki/Localizaci%C3%B3n-de-textos#cr%C3%A9ditos-finales)
 
 
 ***
