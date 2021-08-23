@@ -25,6 +25,7 @@ Aquí encontrarás un índice con enlaces directos a las localizaciones de los t
 
 * Pokémon
     * [Nombres Pokémon](https://github.com/illustietor/pokered_SPANISH/wiki/Localizaci%C3%B3n-de-textos#nombres-pok%C3%A9mon)
+    * [Detalles Pokémon]
     * [Tipos Pokémon](https://github.com/illustietor/pokered_SPANISH/wiki/Localizaci%C3%B3n-de-textos#tipos-pok%C3%A9mon)
     * [Movimientos Pokémon](https://github.com/illustietor/pokered_SPANISH/wiki/Localizaci%C3%B3n-de-textos#movimientos-pok%C3%A9mon)
     * [Pokémon intercambiados](https://github.com/illustietor/pokered_SPANISH/wiki/Localizaci%C3%B3n-de-textos#pok%C3%A9mon-intercambiados)
@@ -370,6 +371,16 @@ Aquí encontrarás un índice con enlaces directos a las localizaciones de los t
 ### Nombres Pokémon
 * [Lista nombres Pokémon](https://github.com/illustietor/pokered_SPANISH/blob/18a9e80a948bbc34622911e6a5b4e860ef69b6db/data/pokemon/names.asm)
     > Lista con todos los nombres de los Pokémon del juego, incluyendo los MissingNo (ninguno ha sido traducido debido a que la versión española mantiene los nombres de la versión inglesa).
+
+### Detalles Pokémon
+* [Descripciones Pokédex] (dex_text.asm)
+    > Breve descripción que acompaña a cada Pokémon en su entrada de la Pokédex.
+
+* [Especie, peso y altura Pokédex] (dex_entries.asm)
+    > Especie, peso y altura de cada Pokémon.
+
+* [Pantalla de estado] (status_screen.asm)
+    > Textos y elementos que aparecen en la pantalla de estado de un Pokémon específico (la que se accede por el menú Pokémon o en el PC de Alguien/Bill).
 
 ### Tipos Pokémon
 * [Tipos Pokémon](https://github.com/illustietor/pokered_SPANISH/blob/54004e38762fdc3243499a37e805ce0ae110a426/data/types/names.asm#L28)
