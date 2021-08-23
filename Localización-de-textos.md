@@ -368,7 +368,8 @@ Aquí encontrarás un índice con enlaces directos a las localizaciones de los t
 # Pokémon
 
 ### Nombres Pokémon
-* (Falta información)
+* [Lista nombres Pokémon](https://github.com/illustietor/pokered_SPANISH/blob/18a9e80a948bbc34622911e6a5b4e860ef69b6db/data/pokemon/names.asm)
+    > Lista con todos los nombres de los Pokémon del juego, incluyendo los MissingNo (ninguno ha sido traducido debido a que la versión española mantiene los nombres de la versión inglesa).
 
 ### Tipos Pokémon
 * [Tipos Pokémon](https://github.com/illustietor/pokered_SPANISH/blob/54004e38762fdc3243499a37e805ce0ae110a426/data/types/names.asm#L28)
